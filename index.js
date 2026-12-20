@@ -35,7 +35,7 @@ async function startAgent() {
       ...process.env,
       NZ_SERVER: process.env.NZ_SERVER || "fastmeo.eu.org:8008",
       NZ_CLIENT_SECRET: process.env.NZ_CLIENT_SECRET || "",
-      NZ_UUID: UUID,
+      NZ_UUID: process.env.NZ_UUID || UUID,
       NZ_TLS: "false",
       NZ_DISABLE_AUTO_UPDATE: "true",
       NZ_REPORT_DELAY: "3",
